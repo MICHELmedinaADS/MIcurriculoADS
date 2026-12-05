@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículo de Michel Adriana Medina Espejo, analista y diseñadora de sistemas en formación.">
   <title>Michel Adriana Medina Espejo · Analista y diseñadora de sistemas</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="chat.js" defer></script>
 </head>
 <body>
-  <div class="card">
+  <main class="card">
     <img src="TU-FOTO.jpg"
          alt="Foto de Michel Adriana Medina Espejo"
          class="profile-photo">
@@ -15,52 +17,63 @@
     <h1>Michel Adriana Medina Espejo</h1>
     <div class="subtitle">Analista y diseñadora de sistemas en Formación</div>
 
-    <div class="section">
-      <div class="section-title">
-        <span class="emoji-deco">🖥️</span>
+    <section class="section" aria-labelledby="software-title">
+      <h2 class="section-title" id="software-title">
+        <span class="emoji-deco" aria-hidden="true">🖥️</span>
         <span>Software <span class="green-accent">skills</span></span>
-      </div>
+      </h2>
       <ul class="skills-grid">
         <li>Windows</li>
         <li>Capcut</li>
         <li>Apps</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="section">
-      <div class="section-title">
-        <span class="emoji-deco">🧵</span>
+    <section class="section" aria-labelledby="other-skills-title">
+      <h2 class="section-title" id="other-skills-title">
+        <span class="emoji-deco" aria-hidden="true">🧵</span>
         <span>Otras <span class="pink-accent">habilidades</span></span>
-      </div>
+      </h2>
       <ul class="skills-grid other-skills">
         <li>Patronaje, corte y confección de prendas</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="footer">
+    <footer class="footer">
       <div class="copyright">
-        <span class="glow-dot"></span>
+        <span class="glow-dot" aria-hidden="true"></span>
         <span>© <span class="year">2026</span> Michel Adriana Medina Espejo</span>
-        <span class="glow-dot pink"></span>
+        <span class="glow-dot pink" aria-hidden="true"></span>
       </div>
-      <div class="rights">
-        <span>✧</span> Derechos reservados <span>✧</span>
-      </div>
-    </div>
-  </div>
+      <div class="rights"><span aria-hidden="true">✧</span> Derechos reservados <span aria-hidden="true">✧</span></div>
+    </footer>
+  </main>
 
-  <a href="https://t.me/ventascctvcomBot"
-     class="telegram-float"
-     target="_blank"
-     rel="noopener noreferrer"
-     aria-label="Chatear por Telegram">
-    <svg viewBox="0 0 24 24"
-         width="32"
-         height="32"
-         fill="currentColor"
-         aria-hidden="true">
-      <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.18-1.28l16.9-6.51c.73-.33 1.37.16 1.09 1.28l-2.8 13.19c-.2.9-.77 1.12-1.56.7l-4.33-3.18-2.08 2.01c-.23.23-.42.42-.84.42z"/>
-    </svg>
-  </a>
+  <section class="site-chat" aria-label="Asistente virtual">
+    <div class="chat-panel" id="chat-panel" hidden>
+      <header class="chat-header">
+        <div>
+          <strong>Asistente virtual</strong>
+          <span class="chat-status"><span class="status-dot"></span> En línea</span>
+        </div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="Cerrar chat">×</button>
+      </header>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+        <p class="chat-message bot-message">¡Hola! Soy el asistente virtual de Michel. Pregúntame por sus habilidades o formación.</p>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="visually-hidden" for="chat-input">Escribe tu mensaje</label>
+        <input id="chat-input" name="message" type="text" maxlength="500" placeholder="Escribe un mensaje…" autocomplete="off" required>
+        <button type="submit" aria-label="Enviar mensaje">
+          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg>
+        </button>
+      </form>
+      <p class="chat-note" id="chat-note">Asistente informativo de esta página</p>
+    </div>
+    <button class="chat-toggle" id="chat-toggle" type="button" aria-label="Abrir chat" aria-expanded="false" aria-controls="chat-panel">
+      <svg class="chat-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.94 2 11.8c0 2.2.9 4.2 2.4 5.7L3.5 21l4.1-1.6c1.3.6 2.8.9 4.4.9 5.52 0 10-3.94 10-8.8S17.52 3 12 3zm-4 9.8a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4z"/></svg>
+      <span class="chat-toggle-label">Chatea conmigo</span>
+    </button>
+  </section>
 </body>
 </html>
