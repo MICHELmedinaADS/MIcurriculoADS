@@ -9,43 +9,51 @@
   <script src="chat.js" defer></script>
 </head>
 <body>
-  <main class="card">
-    <img src="TU-FOTO.jpg"
-         alt="Foto de Michel Adriana Medina Espejo"
-         class="profile-photo">
-
-    <h1>Michel Adriana Medina Espejo</h1>
-    <div class="subtitle">Analista y diseñadora de sistemas en Formación</div>
-
-    <section class="section" aria-labelledby="software-title">
-      <h2 class="section-title" id="software-title">
-        <span class="emoji-deco" aria-hidden="true">🖥️</span>
-        <span>Software <span class="green-accent">skills</span></span>
-      </h2>
-      <ul class="skills-grid">
-        <li>Windows</li>
-        <li>Capcut</li>
-        <li>Apps</li>
-      </ul>
-    </section>
-
-    <section class="section" aria-labelledby="other-skills-title">
-      <h2 class="section-title" id="other-skills-title">
-        <span class="emoji-deco" aria-hidden="true">🧵</span>
-        <span>Otras <span class="pink-accent">habilidades</span></span>
-      </h2>
-      <ul class="skills-grid other-skills">
-        <li>Patronaje, corte y confección de prendas</li>
-      </ul>
-    </section>
-
-    <footer class="footer">
-      <div class="copyright">
-        <span class="glow-dot" aria-hidden="true"></span>
-        <span>© <span class="year">2026</span> Michel Adriana Medina Espejo</span>
-        <span class="glow-dot pink" aria-hidden="true"></span>
+  <main class="container">
+    <header class="profile-header">
+      <div class="photo-ring">
+        <img src="TU-FOTO.jpg" alt="Foto de Michel Adriana Medina Espejo" class="profile-photo">
       </div>
-      <div class="rights"><span aria-hidden="true">✧</span> Derechos reservados <span aria-hidden="true">✧</span></div>
+      <h1>Michel Adriana Medina Espejo</h1>
+      <p class="subtitle">Analista y diseñadora de sistemas en formación</p>
+    </header>
+
+    <section class="skills-panel">
+      <h2><span aria-hidden="true">🖥️</span> Hard Skills</h2>
+      <hr>
+
+      <h3>Software Skills</h3>
+      <div class="tags">
+        <span>Windows</span>
+        <span>Capcut</span>
+        <span>Apps</span>
+      </div>
+
+      <h3>Hardware Skills</h3>
+      <div class="tags">
+        <span>Configuración y reparación de PC y laptops</span>
+      </div>
+
+      <h3>Otras Skills</h3>
+      <div class="tags">
+        <span>Patronaje, corte y confección de prendas</span>
+      </div>
+    </section>
+
+    <section class="skills-panel soft-panel">
+      <h2><span aria-hidden="true">🎀</span> Soft Skills</h2>
+      <hr>
+      <div class="tags">
+        <span>Comunicación asertiva y efectiva</span>
+        <span>Trabajo en equipo y colaboración</span>
+        <span>Adaptabilidad</span>
+        <span>Pensamiento crítico</span>
+      </div>
+    </section>
+
+    <footer>
+      <div class="university-mark" aria-label="Universidad"></div>
+      <p class="copyright">© <span id="year">2026</span> Michel Adriana Medina Espejo<br>Derechos reservados</p>
     </footer>
   </main>
 
@@ -64,14 +72,12 @@
       <form class="chat-form" id="chat-form">
         <label class="visually-hidden" for="chat-input">Escribe tu mensaje</label>
         <input id="chat-input" name="message" type="text" maxlength="500" placeholder="Escribe un mensaje…" autocomplete="off" required>
-        <button type="submit" aria-label="Enviar mensaje">
-          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg>
-        </button>
+        <button type="submit" aria-label="Enviar mensaje">➤</button>
       </form>
       <p class="chat-note" id="chat-note">Asistente informativo de esta página</p>
     </div>
     <button class="chat-toggle" id="chat-toggle" type="button" aria-label="Abrir chat" aria-expanded="false" aria-controls="chat-panel">
-      <svg class="chat-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.94 2 11.8c0 2.2.9 4.2 2.4 5.7L3.5 21l4.1-1.6c1.3.6 2.8.9 4.4.9 5.52 0 10-3.94 10-8.8S17.52 3 12 3zm-4 9.8a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm4 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4z"/></svg>
+      <span aria-hidden="true">💬</span>
       <span class="chat-toggle-label">Chatea conmigo</span>
     </button>
   </section>
