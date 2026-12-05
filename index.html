@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Currículo de Michel Adriana Medina Espejo, analista y diseñadora de sistemas en formación.">
+  <meta name="theme-color" content="#071a1a">
   <title>Michel Adriana Medina Espejo · Analista y diseñadora de sistemas</title>
   <link rel="stylesheet" href="styles.css">
   <script src="chat.js" defer></script>
@@ -14,35 +15,53 @@
       <div class="photo-ring">
         <img src="TU-FOTO.jpg" alt="Foto de Michel Adriana Medina Espejo" class="profile-photo">
       </div>
+      <p class="eyebrow">PORTAFOLIO PERSONAL</p>
       <h1>Michel Adriana Medina Espejo</h1>
       <p class="subtitle">Analista y diseñadora de sistemas en formación</p>
+      <span class="availability"><span aria-hidden="true"></span> En constante aprendizaje</span>
     </header>
 
-    <section class="skills-panel">
-      <h2><span aria-hidden="true">🖥️</span> Hard Skills</h2>
-      <hr>
-
-      <h3>Software Skills</h3>
-      <div class="tags">
-        <span>Windows</span>
-        <span>Capcut</span>
-        <span>Apps</span>
+    <section class="skills-panel" aria-labelledby="hard-skills-title">
+      <div class="panel-heading">
+        <span class="panel-icon" aria-hidden="true">⌘</span>
+        <div>
+          <p class="section-kicker">CONOCIMIENTOS</p>
+          <h2 id="hard-skills-title">Hard skills</h2>
+        </div>
       </div>
 
-      <h3>Hardware Skills</h3>
-      <div class="tags">
-        <span>Configuración y reparación de PC y laptops</span>
+      <div class="skill-group">
+        <h3>Software</h3>
+        <div class="tags">
+          <span>Windows</span>
+          <span>CapCut</span>
+          <span>Aplicaciones</span>
+        </div>
       </div>
 
-      <h3>Otras Skills</h3>
-      <div class="tags">
-        <span>Patronaje, corte y confección de prendas</span>
+      <div class="skill-group">
+        <h3>Hardware</h3>
+        <div class="tags">
+          <span>Configuración y reparación de PC y laptops</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Otras habilidades</h3>
+        <div class="tags">
+          <span>Patronaje, corte y confección de prendas</span>
+        </div>
       </div>
     </section>
 
-    <section class="skills-panel soft-panel">
-      <h2><span aria-hidden="true">🎀</span> Soft Skills</h2>
-      <hr>
+    <section class="skills-panel soft-panel" aria-labelledby="soft-skills-title">
+      <div class="panel-heading">
+        <span class="panel-icon soft-icon" aria-hidden="true">✦</span>
+        <div>
+          <p class="section-kicker">FORMA DE TRABAJAR</p>
+          <h2 id="soft-skills-title">Soft skills</h2>
+        </div>
+      </div>
       <div class="tags">
         <span>Comunicación asertiva y efectiva</span>
         <span>Trabajo en equipo y colaboración</span>
@@ -52,8 +71,7 @@
     </section>
 
     <footer>
-      <div class="university-mark" aria-label="Universidad"></div>
-      <p class="copyright">© <span id="year">2026</span> Michel Adriana Medina Espejo<br>Derechos reservados</p>
+      <p class="copyright">© <span id="year">2026</span> Michel Adriana Medina Espejo <span aria-hidden="true">·</span> Derechos reservados</p>
     </footer>
   </main>
 
